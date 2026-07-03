@@ -1,0 +1,6 @@
+streamlit
+pandas
+pillow
+pdf2docx
+docx2pdf
+openpyxl
